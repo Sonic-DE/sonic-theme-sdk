@@ -10,4 +10,4 @@ Tools for theme and widget creators to preview and explore SonicDE themes, icons
 
 ## 6.8.0 (2026-10-20)
 
-- Behind the scenes: updated to build against SonicDE 6.8.0.
+No SonicDE-specific changes in this release; it brings the package up to date with upstream.
